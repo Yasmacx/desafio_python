@@ -51,8 +51,8 @@ def validar_crm(crm):
 
     return {"valido": True, "mensagem": "CRM disponível para cadastro."}
 
-
-def consultar_medico(termo_busca=None):
+    #função duplicada mas com menos funcionalidade
+    #def consultar_medico(termo_busca=None):
                         #none é usado para se o usuario nao colocar oq ele quer procurar, ele coloca todas as infos
     conectar = conectar_db()
     cursor = conectar.cursor()
@@ -98,6 +98,7 @@ def consultar_medico(termo_busca=None):
 
     return {"sucesso": True, "dados": lista_medicos}
 
+    #escolher esse inves da outra função
 def consultar_dados_medico(palavra_chave=None):
     conectar = conectar_db()
     cursor = conectar.cursor()

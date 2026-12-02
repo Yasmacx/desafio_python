@@ -12,6 +12,6 @@ ULTIMA ATUALIZAÇÃO:
 
 1 - toda a regra de negocio do sistema, 3 funcionalidade dos medicos
 2 - cadastro medico, verificar crm e procurar dados no banco
-3 - como o medico vai usar as funções
-4 - fazer todo as funções do gereciamento medico ate essa semana
+3 - reciamcomo o medico vai usar as funções
+4 - fazer todo as funções do geento medico ate essa semana
 5 - fazer gerenciamento de disponibilidade
