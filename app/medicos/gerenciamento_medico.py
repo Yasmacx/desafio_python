@@ -3,6 +3,33 @@ from database.connection import conectar_db
 
 
 def cadastrar_medico(nome, especialidade, crm):
+    #VALIDAÇÃO DE STRING NO NOME
+    if not nome or not isinstance(nome, str):
+        return {"valido": False, "mensagem": "Nome inválido. O formato deve ser um texto preenchido."}
+
+    nome_limpo = nome.strip()
+
+    if len(nome_limpo) == 0:
+        return {"valido": False, "mensagem": "O Nome não pode ser vazio."}
+
+    #VALIDAÇÃO DE STRING ESPECIALIDADE
+    if not especialidade or not isinstance(especialidade, str):
+        return {"valido": False, "mensagem": "Especialidaded inválido. O formato deve ser um texto preenchido."}
+
+    especialidade_limpo = especialidade.strip()
+
+    if len(especialidade_limpo) == 0:
+        return {"valido": False, "mensagem": "A especialidade não pode ser vazio."}
+
+    #VALIDAÇÃO DE STRING DE CRM
+    if not crm or not isinstance(crm, str):
+        return {"valido": False, "mensagem": "CRM inválido. O formato deve ser um texto preenchido."}
+
+    crm_limpo = crm.strip()
+
+    if len(crm_limpo) == 0:
+        return {"valido": False, "mensagem": "O CRM não pode ser vazio."}
+
     conectar = conectar_db()
     cursor = conectar.cursor()
 
