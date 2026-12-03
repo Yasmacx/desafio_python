@@ -24,3 +24,11 @@ CREATE TABLE IF NOT EXISTS credenciais_medicos (
     FOREIGN KEY (medico_id) REFERENCES medicos(id)
 );
     """)
+
+    conectar.commit()  # grava alterações para sempre no banco de dados, igual github
+    conectar.close()  # ppara de conectar o banco de dados no arquivo, por contado uso da memoria temporario
+
+
+if __name__ == "__main__":
+    create_table()
+    print("Tabela criada com sucesso!")
