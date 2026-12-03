@@ -1,5 +1,5 @@
 import sqlite3
-from database.connection import conectar_db
+from database.tabela_usuarios_geral import conectar_db
 
 
 def cadastrar_medico(nome, especialidade, crm):
